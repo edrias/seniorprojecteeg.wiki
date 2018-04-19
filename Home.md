@@ -14,7 +14,13 @@ ToDo for Each Individual:
 ## Explore various machine learning classification techniques for classifying real image versus scrambled
 * Each epoch in the preprocessed data has an event associated with it.
      * before
-     * after
-     * new
-     * scramble
+     * after 
+     * new - New images seen by subject
+     * scramble - Scrambled images seen by subject
 * These events correspond to what is happening during the 1.4 seconds of an epoch. 
+
+## Classification of data
+### Logistic Regression
+* Created a Pipeline for preprocessing, and 
+
+### SVM 
