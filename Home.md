@@ -24,3 +24,6 @@ ToDo for Each Individual:
 * Created a Pipeline for preprocessing, and 
 
 ### SVM 
+* Attempted to create an SVM classifier to detect New vs. Scrambled images. 
+* Pipeline: 10-fold Cross-validation --> Common Spatial Pattern (CSP) --> SVM 
+* Average accuracy: 51%
