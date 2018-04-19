@@ -36,3 +36,11 @@ ToDo for Each Individual:
 * Attempted to create an SVM classifier to detect New vs. Scrambled images. 
 * Pipeline: 10-fold Cross-validation --> Common Spatial Pattern (CSP) --> SVM 
 * Average accuracy: 51%
+
+### Issues: 
+* Lack of understanding of data.
+     * What were the rows and columns of the data when being fed into the classifier? Answering this gives insight as to how we can adjust the data to improve our scores. 
+* Why were our results the way they were? 
+     * Question all results!
+***
+# Week Three Status Update
