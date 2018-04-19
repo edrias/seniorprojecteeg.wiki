@@ -21,8 +21,17 @@ ToDo for Each Individual:
 
 ## Classification of data
 ### Logistic Regression
-* Created a Pipeline for preprocessing, and 
-
+* Sampled 5 random files of epoched data.
+     * Filtered each of the five epoch objects for events *new* and *scrambled*.
+     * Concatenated each filtered epoch into one object.
+* Created a Pipeline for preprocessing
+     * Xdawn: A spatial filter that reduces noise within signals
+     * Vectorizer: Converts data into a n_sample * n_feature array
+     * MinMaxScaler: scales features into a range of (0,1).
+     * Logistic Regression: The classifier 
+* Cross-Validation
+     * Stratified k-fold cross validation
+          *  Ensures that each class (target value) is more or less equally represented when splitting the data into train/test.
 ### SVM 
 * Attempted to create an SVM classifier to detect New vs. Scrambled images. 
 * Pipeline: 10-fold Cross-validation --> Common Spatial Pattern (CSP) --> SVM 
