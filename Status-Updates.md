@@ -44,3 +44,23 @@ ToDo for Each Individual:
      * Question all results!
 ***
 # Week Three Status Update
+## Each member was tasked with a classifier to test on our data.
+* Naive Bayes (Shateesh)
+* Logistic Regression (Emmanuil)
+* KNN (Junchen)
+* Linear Discriminatory Analysis (Tarekul)
+
+***
+### Naive Bayes
+
+### Logistic Regression
+* The pipeline for this classifier:
+    * Vectorizer
+    * StandardScaler
+    * LogsiticRegression
+* After reading data for all runs of all subjects, we discovered that two runs of subject 26 were corrupt and could not be read. When the first histogram of scores was plotted, the outliers near score 1.0 were investigated and we discovered that there was a combination of noise and lack of epochs for those files. 
+* I then filtered only for files that had more than 200 epochs. Since we filter for two events out of four, that number gets more or less halved. 
+* The classifier was ran with L1 and L2 penalty. The averages were not too different, with L1 having an average score of 67% and L2 with an average score 68%.
+### KNN
+
+### Linear Discriminatory Analysis
