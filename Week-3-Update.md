@@ -1,6 +1,6 @@
 # Week 3: Simpler classifiers 
 
-* Naive Bayes (Shateesh)  
+**Naive Bayes (Shateesh)**
 I decided to use the Gaussian Naive Bayes classifier in Scikit Learn because the EEG data most likely fits a gaussian distribution. The features are not discrete, so multinomial NB wouldn't make sense to use. Similarly, the data is not binary, so Bernoulli NB was not used. 
     * The pipeline was: Stratified K Fold --> Vectorizer --> StandardScaler --> GaussianNB 
     * I ran this classifier on each file for each subject, each run. The average accuracy was 63.18% 
