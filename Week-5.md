@@ -1,0 +1,2 @@
+# Week 5: Back to the Drawing Board  
+After meeting with Dr. Ellmore's lab, we've had to reconsider our project. We've narrowed down our possible data sets to two domains (images, audio samples) that relate to EEG data. This week, we researched these two domains, as well as look for any deep learning network that generates audio/images from a different data source (e.g., text) in which we can hopefully replace the input data with EEG data. Our findings are listed below. 
