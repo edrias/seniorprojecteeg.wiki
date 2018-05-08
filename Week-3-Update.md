@@ -12,3 +12,11 @@ Another technique for regrouping the data was to only use 400-1000ms of the data
 * the mean accuracy for this was 63.07% 
 
 Overall, regrouping the data had little to no affect on the average accuracy scores of the GaussianNB classifier. 
+
+
+**KNN (Junchen)**
+I tried to use the KNN classifier in Scikit Learn to classify our data, I didn't include the standard scalar in my pipeline because it actually leads to a lower accuracy.
+* The pipeline was: Stratified K Fold --> Vectorizer --> KNN
+* The KNN classifier was run on each file of each run for each subject. The average accuracy was 62.78% when K-neighbor=7
+* The average accuracy for KNN was 63.40% when I set the K-neighbor=11.
+I also tried to do a comparison for the accuracies between K-neighbor=7 and k-neighbor=11. However, the results are not generalized. K-neighbor=7 might give a higher accuracy for one subject file but a lower accuracy for another.
