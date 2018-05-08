@@ -7,7 +7,7 @@
 * The average accuracy was < 60%.  
 
 **EDA (Junchen)**
- * Exploring different EDA to visualize our raw data
+ * Exploring different EDA to visualize our data
  * Our data are three-dimensional composed of [Epoch, Frequency, Time]
  * Each Epoch has an event associated with it.
  * There are in total four events in our data: New Scramble Before After
