@@ -21,3 +21,10 @@ I tried to use the KNN classifier in Scikit Learn to classify our data, I didn't
 * The average accuracy for KNN was 63.40% when I set the K-neighbor=11.
 
 I also tried to do a comparison for the accuracies between K-neighbor=7 and k-neighbor=11. However, the results are not generalized. K-neighbor=7 might give a higher accuracy for one subject file but a lower accuracy for another file.
+
+**Logistic Regression (Emmanuil)**
+* Continuing with last weeks effort to classify, I classified all runs of all subjects.
+* When plotting a histogram, there were outliers that had scores above 80% and 90%
+    * Upon investigation, outlier files lacked a epochs or had artifacts. 
+* I tried classifying by splitting EEG data in half to double number of samples. However classification was not any more successful than using all the data.
+* Another method used was using a slice of EEG data where subjects were most likely to recognize the image they were staring at. Despite this effort, classification scores did not increase.
