@@ -9,3 +9,18 @@
     * Theta: Frequencies 4-7 Hz. Seen during sleep and young children.
     * Delta: frequencies up to 4 Hz. Highest amplitude and slowest waves. Common in children under one year, as well as some during some parts of sleep. 
 
+# Applications of EEG
+* BCI (Brain Computer Interface) [Source](https://ieeexplore.ieee.org/abstract/document/7079068/)
+    * The common use of EEG with BCI is to connect a disabled person to a computer so they can operate an external limb that they physically paralyzed in.
+* The integration of machine learning has improved the field of BCI.
+* The typical process for a BCI is as follows:
+    * Gather EEG data
+    * Pre-processing
+    * Feature Extraction
+    * Classification
+    * Movement of robotic Limb
+    * Feedback to the brain.
+* _Add more_
+
+# What problems can _we_ can solve by generating EEG?
+* 
