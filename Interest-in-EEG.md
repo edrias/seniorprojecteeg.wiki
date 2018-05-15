@@ -23,4 +23,5 @@
 * _Add more_
 
 # What problems can _we_ can solve by generating EEG?
-* 
+* Before a researcher dedicates time and money into a study, they can generate EEG based on their stimuli. This will allow them to gauge the usefulness of their study. Useful aspects that they can look at include:
+    * Alpha, beta, theta, delta bands: Seeing which waves are more prevalent in the EEG signals
